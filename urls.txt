@@ -3221,7 +3221,7 @@ https://github.com/meilisearch/meilisearch/releases/tag/v1.8.4
 https://github.com/meilisearch/meilisearch/releases/tag/v1.9.1
 https://github.com/memcached/memcached/wiki/ReleaseNotes1439
 https://github.com/memcached/memcached/wiki/ReleaseNotes1522
-https://github.com/memcached/memcached/wiki/ReleaseNotes1645
+https://github.com/memcached/memcached/wiki/ReleaseNotes1646
 https://github.com/metabase/metabase/releases/tag/v0.10.4.1
 https://github.com/metabase/metabase/releases/tag/v0.11.3
 https://github.com/metabase/metabase/releases/tag/v0.12.1
@@ -3700,7 +3700,7 @@ https://github.com/renovatebot/renovate/releases/tag/41.173.1
 https://github.com/renovatebot/renovate/releases/tag/42.99.0
 https://github.com/renovatebot/renovate/releases/tag/43.288.0
 https://github.com/renovatebot/renovate/releases/tag/44.264.1
-https://github.com/renovatebot/renovate/releases/tag/45.3.2
+https://github.com/renovatebot/renovate/releases/tag/45.4.0
 https://github.com/roundcube/roundcubemail/releases/tag/1.0.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.1.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.2.13
