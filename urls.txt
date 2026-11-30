@@ -1899,7 +1899,7 @@ https://github.com/Sylius/Sylius/releases/tag/v2.2.13
 https://github.com/Sylius/Sylius/releases/tag/v2.3.3
 https://github.com/adonisjs/core/releases/tag/v5.9.0
 https://github.com/adonisjs/core/releases/tag/v6.20.0
-https://github.com/adonisjs/core/releases/tag/v7.7.1
+https://github.com/adonisjs/core/releases/tag/v7.7.2
 https://github.com/adoptium/temurin11-binaries/releases/tag/jdk-11.0.33.1+1
 https://github.com/adoptium/temurin16-binaries/releases/tag/jdk-16.0.2+7
 https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.21.1+2
@@ -3288,7 +3288,7 @@ https://github.com/mondoohq/cnspec/releases/tag/v10.12.2
 https://github.com/mondoohq/cnspec/releases/tag/v11.69.1
 https://github.com/mondoohq/cnspec/releases/tag/v12.23.1
 https://github.com/mondoohq/cnspec/releases/tag/v13.39.0
-https://github.com/mondoohq/cnspec/releases/tag/v14.14.0
+https://github.com/mondoohq/cnspec/releases/tag/v14.15.0
 https://github.com/mondoohq/cnspec/releases/tag/v6.19.0
 https://github.com/mondoohq/cnspec/releases/tag/v7.19.2
 https://github.com/mondoohq/cnspec/releases/tag/v8.28.4
@@ -3465,7 +3465,7 @@ https://github.com/phpro/grumphp/releases/tag/v1.16.0
 https://github.com/phpro/grumphp/releases/tag/v2.27.2
 https://github.com/pnpm/pnpm/releases/tag/v10.34.9
 https://github.com/pnpm/pnpm/releases/tag/v11.29.0
-https://github.com/pnpm/pnpm/releases/tag/v12.24.0
+https://github.com/pnpm/pnpm/releases/tag/v12.25.1
 https://github.com/pnpm/pnpm/releases/tag/v4.14.4
 https://github.com/pnpm/pnpm/releases/tag/v5.18.11
 https://github.com/pnpm/pnpm/releases/tag/v6.35.1
@@ -3700,7 +3700,7 @@ https://github.com/renovatebot/renovate/releases/tag/41.173.1
 https://github.com/renovatebot/renovate/releases/tag/42.99.0
 https://github.com/renovatebot/renovate/releases/tag/43.288.0
 https://github.com/renovatebot/renovate/releases/tag/44.264.1
-https://github.com/renovatebot/renovate/releases/tag/45.4.0
+https://github.com/renovatebot/renovate/releases/tag/45.5.0
 https://github.com/roundcube/roundcubemail/releases/tag/1.0.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.1.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.2.13
@@ -5172,6 +5172,7 @@ https://symfony.com/blog/symfony-7-3-11-released
 https://symfony.com/blog/symfony-7-4-25-released
 https://symfony.com/blog/symfony-8-0-16-released
 https://symfony.com/blog/symfony-8-1-13-released
+https://symfony.com/blog/symfony-8-2-0-released
 https://tails.net/news/version_1.8.2/
 https://tails.net/news/version_2.12/
 https://tails.net/news/version_3.16/
