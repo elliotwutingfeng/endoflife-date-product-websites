@@ -821,6 +821,7 @@ https://cwiki.apache.org/confluence/display/NIFI/Release+Notes#ReleaseNotes-Vers
 https://cwiki.apache.org/confluence/display/NIFI/Release+Notes#ReleaseNotes-Version2.10.0
 https://cwiki.apache.org/confluence/display/NIFI/Release+Notes#ReleaseNotes-Version2.11.0
 https://cwiki.apache.org/confluence/display/NIFI/Release+Notes#ReleaseNotes-Version2.12.0
+https://cwiki.apache.org/confluence/display/NIFI/Release+Notes#ReleaseNotes-Version2.13.0
 https://cwiki.apache.org/confluence/display/NIFI/Release+Notes#ReleaseNotes-Version2.2.0
 https://cwiki.apache.org/confluence/display/NIFI/Release+Notes#ReleaseNotes-Version2.3.0
 https://cwiki.apache.org/confluence/display/NIFI/Release+Notes#ReleaseNotes-Version2.4.0
@@ -1236,7 +1237,7 @@ https://docs.jfrog.com/releases/docs/artifactory-self-managed-releases
 https://docs.jfrog.com/releases/docs/security-self-managed-releases
 https://docs.joomla.org/Special:MyLanguage/Joomla_3.10_version_history#Joomla_3.10.12
 https://docs.joomla.org/Special:MyLanguage/Joomla_4.4_version_history#Joomla_4.4.14
-https://docs.joomla.org/Special:MyLanguage/Joomla_5.4_version_history#Joomla_5.4.11
+https://docs.joomla.org/Special:MyLanguage/Joomla_5.4_version_history#Joomla_5.4.12
 https://docs.mattermost.com/upgrade/version-archive
 https://docs.mulesoft.com/release-notes/mule-runtime/mule-4.11.0-release-notes
 https://docs.mulesoft.com/release-notes/mule-runtime/mule-4.12.0-release-notes
@@ -1406,8 +1407,8 @@ https://docs.redhat.com/en/documentation/openshift_container_platform/4.7/html/r
 https://docs.redhat.com/en/documentation/openshift_container_platform/4.8/html/release_notes/ocp-4-8-release-notes
 https://docs.redhat.com/en/documentation/openshift_container_platform/4.9/html/release_notes/ocp-4-9-release-notes
 https://docs.redhat.com/en/documentation/openshift_container_platform/5.0/html/release_notes/ocp-5-0-release-notes
-https://docs.saltproject.io/en/3006/topics/releases/3006.30.html
-https://docs.saltproject.io/en/3008/topics/releases/3008.5.html
+https://docs.saltproject.io/en/3006/topics/releases/3006.31.html
+https://docs.saltproject.io/en/3008/topics/releases/3008.6.html
 https://docs.saltproject.io/en/latest/topics/releases/2014.7.9.html
 https://docs.saltproject.io/en/latest/topics/releases/2015.5.11.html
 https://docs.saltproject.io/en/latest/topics/releases/2015.8.13.html
@@ -1528,7 +1529,7 @@ https://download.nvidia.com/XFree86/Linux-x86_64/520.56.06/README/
 https://downloads.apache.org/httpd/CHANGES_2.4
 https://downloads.haskell.org/ghc/9.10.3/docs/users_guide/9.10.3-notes.html
 https://downloads.haskell.org/ghc/9.12.4/docs/users_guide/9.12.4-notes.html
-https://downloads.haskell.org/ghc/9.14.1/docs/users_guide/9.14.1-notes.html
+https://downloads.haskell.org/ghc/9.14.2/docs/users_guide/9.14.2-notes.html
 https://downloads.haskell.org/ghc/9.4.8/docs/users_guide/9.4.8-notes.html
 https://downloads.haskell.org/ghc/9.6.7/docs/users_guide/9.6.7-notes.html
 https://downloads.haskell.org/ghc/9.8.4/docs/users_guide/9.8.4-notes.html
@@ -1949,7 +1950,7 @@ https://github.com/angular/angular/releases/tag/9.1.13
 https://github.com/angular/angular/releases/tag/v19.2.25
 https://github.com/angular/angular/releases/tag/v20.3.35
 https://github.com/angular/angular/releases/tag/v21.2.26
-https://github.com/angular/angular/releases/tag/v22.3.1
+https://github.com/angular/angular/releases/tag/v22.3.2
 https://github.com/angular/protractor/blob/master/CHANGELOG.md#180
 https://github.com/angular/protractor/blob/master/CHANGELOG.md#251
 https://github.com/angular/protractor/blob/master/CHANGELOG.md#330
@@ -2091,8 +2092,8 @@ https://github.com/argoproj/argo-cd/releases/tag/v3.0.23
 https://github.com/argoproj/argo-cd/releases/tag/v3.1.16
 https://github.com/argoproj/argo-cd/releases/tag/v3.2.12
 https://github.com/argoproj/argo-cd/releases/tag/v3.3.19
-https://github.com/argoproj/argo-cd/releases/tag/v3.4.15
-https://github.com/argoproj/argo-cd/releases/tag/v3.5.9
+https://github.com/argoproj/argo-cd/releases/tag/v3.4.16
+https://github.com/argoproj/argo-cd/releases/tag/v3.5.10
 https://github.com/argoproj/argo-workflows/releases/tag/v3.3.10
 https://github.com/argoproj/argo-workflows/releases/tag/v3.4.18
 https://github.com/argoproj/argo-workflows/releases/tag/v3.5.15
@@ -2131,7 +2132,7 @@ https://github.com/bigbluebutton/bigbluebutton/releases/tag/v2.5.20
 https://github.com/bigbluebutton/bigbluebutton/releases/tag/v2.6.18
 https://github.com/bigbluebutton/bigbluebutton/releases/tag/v2.7.16
 https://github.com/bigbluebutton/bigbluebutton/releases/tag/v3.0.42
-https://github.com/bigbluebutton/bigbluebutton/releases/tag/v4.0.4
+https://github.com/bigbluebutton/bigbluebutton/releases/tag/v4.0.5
 https://github.com/bigbluebutton/greenlight/releases/tag/release-2.14.10
 https://github.com/bigbluebutton/greenlight/releases/tag/release-3.9.2
 https://github.com/cachethq/cachet/releases/tag/v1.0.0
@@ -2275,7 +2276,7 @@ https://github.com/contao/contao/blob/5.4.14/CHANGELOG.md
 https://github.com/contao/contao/blob/5.5.16/CHANGELOG.md
 https://github.com/contao/contao/blob/5.6.11/CHANGELOG.md
 https://github.com/contao/contao/blob/5.7.17/CHANGELOG.md
-https://github.com/contao/contao/blob/6.0.6/CHANGELOG.md
+https://github.com/contao/contao/blob/6.0.7/CHANGELOG.md
 https://github.com/corretto/corretto-11/releases/tag/11.0.33.1.1
 https://github.com/corretto/corretto-17/releases/tag/17.0.21.1.2
 https://github.com/corretto/corretto-18/releases/tag/18.0.2.9.1
@@ -2557,7 +2558,7 @@ https://github.com/getkirby/kirby/releases/tag/3.8.4.4
 https://github.com/getkirby/kirby/releases/tag/3.9.8.3
 https://github.com/getkirby/kirby/releases/tag/4.9.8
 https://github.com/getkirby/kirby/releases/tag/5.6.4
-https://github.com/getkirby/kirby/releases/tag/6.0.0
+https://github.com/getkirby/kirby/releases/tag/6.0.1
 https://github.com/gleam-lang/gleam/releases/tag/v1.19.2
 https://github.com/godotengine/godot/releases/tag/2.1.6-stable
 https://github.com/godotengine/godot/releases/tag/3.0.6-stable
@@ -2710,7 +2711,7 @@ https://github.com/hashicorp/consul/blob/v1.7.14/CHANGELOG.md
 https://github.com/hashicorp/consul/blob/v1.8.19/CHANGELOG.md
 https://github.com/hashicorp/consul/blob/v1.9.17/CHANGELOG.md
 https://github.com/hashicorp/consul/blob/v2.0.4/CHANGELOG.md
-https://github.com/hashicorp/consul/blob/v2.1.0/CHANGELOG.md
+https://github.com/hashicorp/consul/blob/v2.1.1/CHANGELOG.md
 https://github.com/hashicorp/nomad/blob/v0.12.12/CHANGELOG.md
 https://github.com/hashicorp/nomad/blob/v1.0.18/CHANGELOG.md
 https://github.com/hashicorp/nomad/blob/v1.1.18/CHANGELOG.md
@@ -2866,7 +2867,8 @@ https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.528.3
 https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.541.3
 https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.555.3
 https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.568.3
-https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.592
+https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.580.3
+https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.593
 https://github.com/jetty/jetty.project/releases/tag/jetty-10.0.26
 https://github.com/jetty/jetty.project/releases/tag/jetty-11.0.26
 https://github.com/jetty/jetty.project/releases/tag/jetty-12.0.41
@@ -2974,8 +2976,8 @@ https://github.com/knative/serving/releases/tag/knative-v1.2.5
 https://github.com/knative/serving/releases/tag/knative-v1.20.3
 https://github.com/knative/serving/releases/tag/knative-v1.21.3
 https://github.com/knative/serving/releases/tag/knative-v1.22.1
-https://github.com/knative/serving/releases/tag/knative-v1.23.0
-https://github.com/knative/serving/releases/tag/knative-v1.24.0
+https://github.com/knative/serving/releases/tag/knative-v1.23.1
+https://github.com/knative/serving/releases/tag/knative-v1.24.1
 https://github.com/knative/serving/releases/tag/knative-v1.3.2
 https://github.com/knative/serving/releases/tag/knative-v1.4.0
 https://github.com/knative/serving/releases/tag/knative-v1.5.1
@@ -3270,14 +3272,14 @@ https://github.com/metabase/metabase/releases/tag/v0.54.24
 https://github.com/metabase/metabase/releases/tag/v0.55.24.1
 https://github.com/metabase/metabase/releases/tag/v0.56.25.1
 https://github.com/metabase/metabase/releases/tag/v0.57.20
-https://github.com/metabase/metabase/releases/tag/v0.58.43
+https://github.com/metabase/metabase/releases/tag/v0.58.44
 https://github.com/metabase/metabase/releases/tag/v0.59.31.1
 https://github.com/metabase/metabase/releases/tag/v0.60.27
 https://github.com/metabase/metabase/releases/tag/v0.61.21.2
 https://github.com/metabase/metabase/releases/tag/v0.62.19.6
 https://github.com/metabase/metabase/releases/tag/v0.63.22.5
-https://github.com/metabase/metabase/releases/tag/v0.64.9.3
-https://github.com/metabase/metabase/releases/tag/v0.65.7.4
+https://github.com/metabase/metabase/releases/tag/v0.64.10
+https://github.com/metabase/metabase/releases/tag/v0.65.8
 https://github.com/metabase/metabase/releases/tag/v0.9.3
 https://github.com/micronaut-projects/micronaut-core/releases/tag/v1.3.7
 https://github.com/micronaut-projects/micronaut-core/releases/tag/v2.5.13
@@ -3288,7 +3290,7 @@ https://github.com/mondoohq/cnspec/releases/tag/v10.12.2
 https://github.com/mondoohq/cnspec/releases/tag/v11.69.1
 https://github.com/mondoohq/cnspec/releases/tag/v12.23.1
 https://github.com/mondoohq/cnspec/releases/tag/v13.39.0
-https://github.com/mondoohq/cnspec/releases/tag/v14.15.0
+https://github.com/mondoohq/cnspec/releases/tag/v14.16.0
 https://github.com/mondoohq/cnspec/releases/tag/v6.19.0
 https://github.com/mondoohq/cnspec/releases/tag/v7.19.2
 https://github.com/mondoohq/cnspec/releases/tag/v8.28.4
@@ -3322,9 +3324,9 @@ https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V20.md#20.20.2
 https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V21.md#21.7.3
 https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V22.md#22.23.5
 https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V23.md#23.11.1
-https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V24.md#24.22.3
+https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V24.md#24.23.0
 https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V25.md#25.9.0
-https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.13.1
+https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.14.0
 https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V4.md#4.9.1
 https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V5.md#5.12.0
 https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V6.md#6.17.1
@@ -3353,7 +3355,7 @@ https://github.com/numpy/numpy/releases/tag/v2.5.5
 https://github.com/nuxt/nuxt/releases/tag/v1.4.5
 https://github.com/nuxt/nuxt/releases/tag/v2.18.1
 https://github.com/nuxt/nuxt/releases/tag/v3.21.11
-https://github.com/nuxt/nuxt/releases/tag/v4.7.0
+https://github.com/nuxt/nuxt/releases/tag/v4.7.1
 https://github.com/nvm-sh/nvm/releases/tag/v0.1.0
 https://github.com/nvm-sh/nvm/releases/tag/v0.10.0
 https://github.com/nvm-sh/nvm/releases/tag/v0.11.2
@@ -3431,8 +3433,8 @@ https://github.com/openssl/openssl/blob/master/CHANGES.md#openssl-40
 https://github.com/openssl/openssl/blob/master/CHANGES.md#openssl-41
 https://github.com/opentofu/opentofu/blob/v1.10.10/CHANGELOG.md
 https://github.com/opentofu/opentofu/blob/v1.11.14/CHANGELOG.md
-https://github.com/opentofu/opentofu/blob/v1.12.12/CHANGELOG.md
-https://github.com/opentofu/opentofu/blob/v1.13.10/CHANGELOG.md
+https://github.com/opentofu/opentofu/blob/v1.12.13/CHANGELOG.md
+https://github.com/opentofu/opentofu/blob/v1.13.11/CHANGELOG.md
 https://github.com/opentofu/opentofu/blob/v1.6.3/CHANGELOG.md
 https://github.com/opentofu/opentofu/blob/v1.7.10/CHANGELOG.md
 https://github.com/opentofu/opentofu/blob/v1.8.11/CHANGELOG.md
@@ -3440,7 +3442,7 @@ https://github.com/opentofu/opentofu/blob/v1.9.4/CHANGELOG.md
 https://github.com/openzfs/zfs/releases/tag/zfs-0.8.6
 https://github.com/openzfs/zfs/releases/tag/zfs-2.0.7
 https://github.com/openzfs/zfs/releases/tag/zfs-2.1.16
-https://github.com/openzfs/zfs/releases/tag/zfs-2.2.11
+https://github.com/openzfs/zfs/releases/tag/zfs-2.2.12
 https://github.com/openzfs/zfs/releases/tag/zfs-2.3.9
 https://github.com/openzfs/zfs/releases/tag/zfs-2.4.4
 https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5
@@ -3465,7 +3467,7 @@ https://github.com/phpro/grumphp/releases/tag/v1.16.0
 https://github.com/phpro/grumphp/releases/tag/v2.27.2
 https://github.com/pnpm/pnpm/releases/tag/v10.34.9
 https://github.com/pnpm/pnpm/releases/tag/v11.29.0
-https://github.com/pnpm/pnpm/releases/tag/v12.25.1
+https://github.com/pnpm/pnpm/releases/tag/v12.26.0
 https://github.com/pnpm/pnpm/releases/tag/v4.14.4
 https://github.com/pnpm/pnpm/releases/tag/v5.18.11
 https://github.com/pnpm/pnpm/releases/tag/v6.35.1
@@ -3700,7 +3702,7 @@ https://github.com/renovatebot/renovate/releases/tag/41.173.1
 https://github.com/renovatebot/renovate/releases/tag/42.99.0
 https://github.com/renovatebot/renovate/releases/tag/43.288.0
 https://github.com/renovatebot/renovate/releases/tag/44.264.1
-https://github.com/renovatebot/renovate/releases/tag/45.5.0
+https://github.com/renovatebot/renovate/releases/tag/45.11.2
 https://github.com/roundcube/roundcubemail/releases/tag/1.0.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.1.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.2.13
@@ -4037,7 +4039,7 @@ https://github.com/vuejs/vue/releases/tag/v2.7.16
 https://github.com/vuetifyjs/vuetify/releases/tag/v1.5.24
 https://github.com/vuetifyjs/vuetify/releases/tag/v2.7.2
 https://github.com/vuetifyjs/vuetify/releases/tag/v3.13.8
-https://github.com/vuetifyjs/vuetify/releases/tag/v4.3.5
+https://github.com/vuetifyjs/vuetify/releases/tag/v4.3.6
 https://github.com/weechat/weechat/releases/tag/v2.9
 https://github.com/weechat/weechat/releases/tag/v3.0.1
 https://github.com/weechat/weechat/releases/tag/v3.1
@@ -4068,7 +4070,7 @@ https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-21
 https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-23.08.34
 https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-24.08.37
 https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-25.08.20
-https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-26.08.4
+https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-26.08.5
 https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v18.0.5
 https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v18.1.3
 https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v18.10.1
@@ -4335,7 +4337,7 @@ https://kde.org/announcements/plasma/6/6.4.6/
 https://kde.org/announcements/plasma/6/6.5.6/
 https://kde.org/announcements/plasma/6/6.6.7/
 https://kde.org/announcements/plasma/6/6.7.6/
-https://kde.org/announcements/plasma/6/6.8.3/
+https://kde.org/announcements/plasma/6/6.8.4/
 https://kernelnewbies.org/Linux_4.14
 https://kernelnewbies.org/Linux_4.19
 https://kernelnewbies.org/Linux_4.9
@@ -4709,11 +4711,11 @@ https://neos.readthedocs.io/en/7.3/Appendixes/ChangeLogs/7321.html
 https://neos.readthedocs.io/en/8.0/Appendixes/ChangeLogs/8019.html
 https://neos.readthedocs.io/en/8.1/Appendixes/ChangeLogs/8114.html
 https://neos.readthedocs.io/en/8.2/Appendixes/ChangeLogs/8214.html
-https://neos.readthedocs.io/en/8.3/Appendixes/ChangeLogs/8336.html
-https://neos.readthedocs.io/en/8.4/Appendixes/ChangeLogs/849.html
-https://neos.readthedocs.io/en/9.0/Appendixes/ChangeLogs/9019.html
-https://neos.readthedocs.io/en/9.1/Appendixes/ChangeLogs/9111.html
-https://neos.readthedocs.io/en/9.2/Appendixes/ChangeLogs/921.html
+https://neos.readthedocs.io/en/8.3/Appendixes/ChangeLogs/8337.html
+https://neos.readthedocs.io/en/8.4/Appendixes/ChangeLogs/8410.html
+https://neos.readthedocs.io/en/9.0/Appendixes/ChangeLogs/9020.html
+https://neos.readthedocs.io/en/9.1/Appendixes/ChangeLogs/9112.html
+https://neos.readthedocs.io/en/9.2/Appendixes/ChangeLogs/922.html
 https://nextcloud.com/changelog/#latest10
 https://nextcloud.com/changelog/#latest11
 https://nextcloud.com/changelog/#latest12
@@ -4975,6 +4977,7 @@ https://releases.discourse.org/changelog/v2025.11.2
 https://releases.discourse.org/changelog/v2025.12.2
 https://releases.discourse.org/changelog/v2026.1.9
 https://releases.discourse.org/changelog/v2026.10.3
+https://releases.discourse.org/changelog/v2026.11.0
 https://releases.discourse.org/changelog/v2026.2.2
 https://releases.discourse.org/changelog/v2026.3.1
 https://releases.discourse.org/changelog/v2026.4.2
@@ -6135,8 +6138,8 @@ https://www.samba.org/samba/history/samba-4.20.8.html
 https://www.samba.org/samba/history/samba-4.21.10.html
 https://www.samba.org/samba/history/samba-4.22.11.html
 https://www.samba.org/samba/history/samba-4.23.13.html
-https://www.samba.org/samba/history/samba-4.24.8.html
-https://www.samba.org/samba/history/samba-4.25.1.html
+https://www.samba.org/samba/history/samba-4.24.9.html
+https://www.samba.org/samba/history/samba-4.25.2.html
 https://www.samba.org/samba/history/samba-4.3.13.html
 https://www.samba.org/samba/history/samba-4.4.16.html
 https://www.samba.org/samba/history/samba-4.5.16.html
