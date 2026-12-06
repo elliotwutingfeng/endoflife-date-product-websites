@@ -258,7 +258,6 @@ https://bitcoincore.org/en/releases/29.5/
 https://bitcoincore.org/en/releases/30.5/
 https://bitcoincore.org/en/releases/31.3/
 https://bitcoincore.org/en/releases/32.1/
-https://blog.argoproj.io/argo-cd-v3-6-rc1-is-here-c0b562dc78d1
 https://blog.emberjs.com/ember-6-0-released/
 https://blog.emberjs.com/ember-released-6-1/
 https://blog.emberjs.com/ember-released-6-10/
@@ -339,7 +338,6 @@ https://celeborn.apache.org/community/release_notes/release_note_0.6.3/
 https://celeborn.apache.org/community/release_notes/release_note_0.7.0/
 https://checkmk.com/company/newsroom/checkmk-24-integrates-opentelemetry-and-synthetic-testing
 https://checkmk.com/company/newsroom/checkmk-takes-application-monitoring-next-level-synthetic-monitoring
-https://checkmk.com/product/latest-version
 https://cloud.google.com/container-optimized-os/docs/release-notes/m101
 https://cloud.google.com/container-optimized-os/docs/release-notes/m105
 https://cloud.google.com/container-optimized-os/docs/release-notes/m109
@@ -357,7 +355,7 @@ https://cloud.google.com/container-optimized-os/docs/release-notes/m85
 https://cloud.google.com/container-optimized-os/docs/release-notes/m89
 https://cloud.google.com/container-optimized-os/docs/release-notes/m93
 https://cloud.google.com/container-optimized-os/docs/release-notes/m97
-https://code.exim.org/exim/exim/releases/tag/exim-4.100.1
+https://code.exim.org/exim/exim/releases/tag/exim-4.100.3
 https://code.exim.org/exim/exim/releases/tag/exim-4.92.3
 https://code.exim.org/exim/exim/releases/tag/exim-4.93.0.4
 https://code.exim.org/exim/exim/releases/tag/exim-4.94.2
@@ -369,6 +367,7 @@ https://code.exim.org/exim/exim/releases/tag/exim-4.99.5
 https://code.exim.org/exim/exim/releases/tag/exim-4_50
 https://code.exim.org/exim/exim/releases/tag/exim-4_51
 https://code.exim.org/exim/exim/releases/tag/exim-4_52
+https://code.exim.org/exim/exim/releases/tag/exim-4_53
 https://code.exim.org/exim/exim/releases/tag/exim-4_54
 https://code.exim.org/exim/exim/releases/tag/exim-4_61
 https://code.exim.org/exim/exim/releases/tag/exim-4_62
@@ -1038,6 +1037,8 @@ https://docs.cfengine.com/docs/3.27/release-notes/whatsnew/changelog-core/
 https://docs.cfengine.com/docs/3.28/release-notes/whatsnew/changelog-core/
 https://docs.cfengine.com/docs/3.29/release-notes/whatsnew/changelog-core/
 https://docs.checkmk.com/2.1.0/en/cmk_versions.html
+https://docs.checkmk.com/2.2.0/en/release_notes.html
+https://docs.checkmk.com/2.5.0/en/release_notes.html
 https://docs.chef.io/release_notes_client/#10.34.6
 https://docs.chef.io/release_notes_client/#11.18.12
 https://docs.chef.io/release_notes_client/#12.22.5
@@ -1724,6 +1725,7 @@ https://github.com/JetBrains/kotlin/releases/tag/v2.1.21
 https://github.com/JetBrains/kotlin/releases/tag/v2.2.21
 https://github.com/JetBrains/kotlin/releases/tag/v2.3.21
 https://github.com/JetBrains/kotlin/releases/tag/v2.4.21
+https://github.com/JetBrains/kotlin/releases/tag/v2.5.0
 https://github.com/JuliaLang/julia/blob/v1.0.5/NEWS.md
 https://github.com/JuliaLang/julia/blob/v1.10.14/NEWS.md
 https://github.com/JuliaLang/julia/blob/v1.11.9/NEWS.md
@@ -2097,6 +2099,7 @@ https://github.com/argoproj/argo-cd/releases/tag/v3.2.12
 https://github.com/argoproj/argo-cd/releases/tag/v3.3.19
 https://github.com/argoproj/argo-cd/releases/tag/v3.4.16
 https://github.com/argoproj/argo-cd/releases/tag/v3.5.10
+https://github.com/argoproj/argo-cd/releases/tag/v3.6.4
 https://github.com/argoproj/argo-workflows/releases/tag/v3.3.10
 https://github.com/argoproj/argo-workflows/releases/tag/v3.4.18
 https://github.com/argoproj/argo-workflows/releases/tag/v3.5.15
@@ -2134,7 +2137,7 @@ https://github.com/bazelbuild/bazel/releases/tag/9.3.3
 https://github.com/bigbluebutton/bigbluebutton/releases/tag/v2.5.20
 https://github.com/bigbluebutton/bigbluebutton/releases/tag/v2.6.18
 https://github.com/bigbluebutton/bigbluebutton/releases/tag/v2.7.16
-https://github.com/bigbluebutton/bigbluebutton/releases/tag/v3.0.42
+https://github.com/bigbluebutton/bigbluebutton/releases/tag/v3.0.43
 https://github.com/bigbluebutton/bigbluebutton/releases/tag/v4.0.5
 https://github.com/bigbluebutton/greenlight/releases/tag/release-2.14.10
 https://github.com/bigbluebutton/greenlight/releases/tag/release-3.9.2
@@ -3707,7 +3710,7 @@ https://github.com/renovatebot/renovate/releases/tag/41.173.1
 https://github.com/renovatebot/renovate/releases/tag/42.99.0
 https://github.com/renovatebot/renovate/releases/tag/43.288.0
 https://github.com/renovatebot/renovate/releases/tag/44.264.1
-https://github.com/renovatebot/renovate/releases/tag/45.15.1
+https://github.com/renovatebot/renovate/releases/tag/45.16.1
 https://github.com/roundcube/roundcubemail/releases/tag/1.0.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.1.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.2.13
