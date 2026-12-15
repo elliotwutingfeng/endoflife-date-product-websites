@@ -1222,6 +1222,7 @@ https://docs.gitlab.com/releases/19/gitlab-19-3-released/
 https://docs.gitlab.com/releases/19/gitlab-19-4-released/
 https://docs.gitlab.com/releases/19/gitlab-19-5-released/
 https://docs.gitlab.com/releases/19/gitlab-19-6-released/
+https://docs.gitlab.com/releases/19/gitlab-19-7-released/
 https://docs.goauthentik.io/releases/2021.12/#fixed-in-2021125
 https://docs.goauthentik.io/releases/2022.12/#fixed-in-2022123
 https://docs.goauthentik.io/releases/2023.10/#fixed-in-2023107
@@ -2079,7 +2080,7 @@ https://github.com/api-platform/core/releases/tag/v4.0.22
 https://github.com/api-platform/core/releases/tag/v4.1.30
 https://github.com/api-platform/core/releases/tag/v4.2.26
 https://github.com/api-platform/core/releases/tag/v4.3.23
-https://github.com/api-platform/core/releases/tag/v4.4.11
+https://github.com/api-platform/core/releases/tag/v4.4.12
 https://github.com/api-platform/core/releases/tag/v5.0.14
 https://github.com/argoproj/argo-cd/releases/tag/v1.0.2
 https://github.com/argoproj/argo-cd/releases/tag/v1.1.2
@@ -2230,7 +2231,7 @@ https://github.com/cilium/cilium/releases/tag/v1.18.17
 https://github.com/cilium/cilium/releases/tag/v1.19.11
 https://github.com/cilium/cilium/releases/tag/v1.20.5
 https://github.com/ckeditor/ckeditor4/releases/tag/4.25.2-lts
-https://github.com/ckeditor/ckeditor5/releases/tag/v49.1.0
+https://github.com/ckeditor/ckeditor5/releases/tag/v49.3.0
 https://github.com/coder/coder/releases/tag/v2.10.3
 https://github.com/coder/coder/releases/tag/v2.11.4
 https://github.com/coder/coder/releases/tag/v2.12.6
@@ -2977,6 +2978,7 @@ https://github.com/kiali/kiali/releases/tag/v2.32.0
 https://github.com/kiali/kiali/releases/tag/v2.33.2
 https://github.com/kiali/kiali/releases/tag/v2.34.1
 https://github.com/kiali/kiali/releases/tag/v2.35.1
+https://github.com/kiali/kiali/releases/tag/v2.36.1
 https://github.com/kiali/kiali/releases/tag/v2.4.25
 https://github.com/kiali/kiali/releases/tag/v2.5.0
 https://github.com/kiali/kiali/releases/tag/v2.6.0
@@ -3485,7 +3487,7 @@ https://github.com/phoenixframework/phoenix/releases/tag/v1.4.18
 https://github.com/phoenixframework/phoenix/releases/tag/v1.5.17
 https://github.com/phoenixframework/phoenix/releases/tag/v1.6.19
 https://github.com/phoenixframework/phoenix/releases/tag/v1.7.26
-https://github.com/phoenixframework/phoenix/releases/tag/v1.8.18
+https://github.com/phoenixframework/phoenix/releases/tag/v1.8.19
 https://github.com/phpmyadmin/phpmyadmin/blob/QA_4_6/ChangeLog
 https://github.com/phpmyadmin/phpmyadmin/blob/QA_4_7/ChangeLog
 https://github.com/phpmyadmin/phpmyadmin/blob/QA_4_8/ChangeLog
@@ -3736,7 +3738,7 @@ https://github.com/renovatebot/renovate/releases/tag/41.173.1
 https://github.com/renovatebot/renovate/releases/tag/42.99.0
 https://github.com/renovatebot/renovate/releases/tag/43.288.0
 https://github.com/renovatebot/renovate/releases/tag/44.264.1
-https://github.com/renovatebot/renovate/releases/tag/45.32.3
+https://github.com/renovatebot/renovate/releases/tag/45.34.3
 https://github.com/roundcube/roundcubemail/releases/tag/1.0.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.1.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.2.13
@@ -4125,6 +4127,7 @@ https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.3.7
 https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.4.6
 https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.5.5
 https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.6.2
+https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.7.0
 https://go.dev/doc/devel/release#go1.10.minor
 https://go.dev/doc/devel/release#go1.11.minor
 https://go.dev/doc/devel/release#go1.12.minor
