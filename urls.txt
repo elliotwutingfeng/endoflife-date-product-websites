@@ -1544,6 +1544,7 @@ https://documentation.commvault.com/11.40/software/changes_in_innovation_release
 https://documentation.commvault.com/11.40/software/list_of_maintenance_releases_in_11_40.html
 https://documentation.commvault.com/11.42/software/list_of_update_releases_in_11_42.html
 https://documentation.commvault.com/11.44/software/maintenance_release_in_11_44.html
+https://documentation.commvault.com/11.45/software/maintenance_releases_in_11_45.html
 https://documentation.commvault.com/11.46/software/innovation_update_release_in_11_46.html
 https://documentation.commvault.com/2024e/software/list_of_maintenance_releases_for_commvault_platform_release_2024e.html
 https://documentation.concretecms.org/9-x/developers/introduction/version-history/5640
@@ -1552,7 +1553,7 @@ https://download.nvidia.com/XFree86/Linux-x86_64/465.24.02/README/
 https://download.nvidia.com/XFree86/Linux-x86_64/520.56.06/README/
 https://downloads.apache.org/httpd/CHANGES_2.4
 https://downloads.haskell.org/ghc/9.10.3/docs/users_guide/9.10.3-notes.html
-https://downloads.haskell.org/ghc/9.12.4/docs/users_guide/9.12.4-notes.html
+https://downloads.haskell.org/ghc/9.12.5/docs/users_guide/9.12.5-notes.html
 https://downloads.haskell.org/ghc/9.14.2/docs/users_guide/9.14.2-notes.html
 https://downloads.haskell.org/ghc/9.4.8/docs/users_guide/9.4.8-notes.html
 https://downloads.haskell.org/ghc/9.6.7/docs/users_guide/9.6.7-notes.html
@@ -1651,6 +1652,8 @@ https://get.typo3.org/release-notes/11.5.58
 https://get.typo3.org/release-notes/12.4.53
 https://get.typo3.org/release-notes/13.4.42
 https://get.typo3.org/release-notes/14.3.14
+https://get.typo3.org/release-notes/4.7.20
+https://get.typo3.org/release-notes/6.2.57
 https://get.typo3.org/release-notes/7.6.58
 https://get.typo3.org/release-notes/8.7.58
 https://get.typo3.org/release-notes/9.5.55
@@ -1753,6 +1756,15 @@ https://github.com/JuliaLang/julia/blob/v1.11.9/NEWS.md
 https://github.com/JuliaLang/julia/blob/v1.12.7/NEWS.md
 https://github.com/JuliaLang/julia/blob/v1.13.5/NEWS.md
 https://github.com/JuliaLang/julia/blob/v1.6.7/NEWS.md
+https://github.com/Kong/kong/releases/tag/1.3.1
+https://github.com/Kong/kong/releases/tag/1.5.1
+https://github.com/Kong/kong/releases/tag/2.1.4
+https://github.com/Kong/kong/releases/tag/2.2.2
+https://github.com/Kong/kong/releases/tag/2.3.4
+https://github.com/Kong/kong/releases/tag/2.4.2
+https://github.com/Kong/kong/releases/tag/2.5.2
+https://github.com/Kong/kong/releases/tag/2.6.1
+https://github.com/Kong/kong/releases/tag/2.7.2
 https://github.com/Kong/kong/releases/tag/2.8.5
 https://github.com/Kong/kong/releases/tag/3.0.2
 https://github.com/Kong/kong/releases/tag/3.1.1
@@ -2093,6 +2105,7 @@ https://github.com/api-platform/core/releases/tag/v4.2.26
 https://github.com/api-platform/core/releases/tag/v4.3.23
 https://github.com/api-platform/core/releases/tag/v4.4.12
 https://github.com/api-platform/core/releases/tag/v5.0.15
+https://github.com/api-platform/core/releases/tag/v5.1.0
 https://github.com/argoproj/argo-cd/releases/tag/v1.0.2
 https://github.com/argoproj/argo-cd/releases/tag/v1.1.2
 https://github.com/argoproj/argo-cd/releases/tag/v1.2.5
@@ -3085,10 +3098,17 @@ https://github.com/kubernetes-sigs/node-feature-discovery/releases/tag/v0.17.4
 https://github.com/kubernetes-sigs/node-feature-discovery/releases/tag/v0.18.3
 https://github.com/kubernetes-sigs/node-feature-discovery/releases/tag/v0.19.0
 https://github.com/kubernetes-sigs/node-feature-discovery/releases/tag/v0.20.1
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.10.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.11.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.12.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.13.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.14.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.15.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.16.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.17.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.18.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.19.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.2.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.20.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.21.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.22.md
@@ -3099,6 +3119,7 @@ https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.26.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.27.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.28.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.29.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.3.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.30.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.31.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.32.md
@@ -3108,6 +3129,12 @@ https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.35.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.36.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md
 https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.4.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.5.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.6.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.7.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.8.md
+https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.9.md
 https://github.com/kumahq/kuma/releases/tag/1.2.3
 https://github.com/kumahq/kuma/releases/tag/1.3.1
 https://github.com/kumahq/kuma/releases/tag/1.4.1
@@ -3952,7 +3979,7 @@ https://github.com/strapi/strapi/releases/tag/v3.6.11
 https://github.com/strapi/strapi/releases/tag/v4.26.2
 https://github.com/strapi/strapi/releases/tag/v5.67.0
 https://github.com/sveltejs/svelte/releases/tag/svelte%404.2.20
-https://github.com/sveltejs/svelte/releases/tag/svelte%405.62.0
+https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0
 https://github.com/sveltejs/svelte/releases/tag/v1.64.1
 https://github.com/sveltejs/svelte/releases/tag/v2.16.1
 https://github.com/sveltejs/svelte/releases/tag/v3.59.2
@@ -4317,6 +4344,7 @@ https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-n
 https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.2/
 https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.4/
 https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.6/
+https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.9/
 https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.0/
 https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.1/
 https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.2/
