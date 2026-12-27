@@ -3784,7 +3784,7 @@ https://github.com/renovatebot/renovate/releases/tag/41.173.1
 https://github.com/renovatebot/renovate/releases/tag/42.99.0
 https://github.com/renovatebot/renovate/releases/tag/43.288.0
 https://github.com/renovatebot/renovate/releases/tag/44.264.1
-https://github.com/renovatebot/renovate/releases/tag/45.53.0
+https://github.com/renovatebot/renovate/releases/tag/45.55.0
 https://github.com/roundcube/roundcubemail/releases/tag/1.0.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.1.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.2.13
