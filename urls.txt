@@ -2419,6 +2419,7 @@ https://github.com/drush-ops/drush/releases/tag/10.6.2
 https://github.com/drush-ops/drush/releases/tag/11.6.0
 https://github.com/drush-ops/drush/releases/tag/12.5.3
 https://github.com/drush-ops/drush/releases/tag/13.8.1
+https://github.com/drush-ops/drush/releases/tag/15.0.1
 https://github.com/drush-ops/drush/releases/tag/5.11.0
 https://github.com/drush-ops/drush/releases/tag/6.7.0
 https://github.com/drush-ops/drush/releases/tag/7.4.2
@@ -3372,10 +3373,10 @@ https://github.com/mondoohq/cnspec/releases/tag/v7.19.2
 https://github.com/mondoohq/cnspec/releases/tag/v8.28.4
 https://github.com/mondoohq/cnspec/releases/tag/v9.14.0
 https://github.com/n42-gateway/n42-gateway/releases/tag/v0.12.22
-https://github.com/n42-gateway/n42-gateway/releases/tag/v0.13.22
-https://github.com/n42-gateway/n42-gateway/releases/tag/v0.14.15
-https://github.com/n42-gateway/n42-gateway/releases/tag/v0.15.7
-https://github.com/n42-gateway/n42-gateway/releases/tag/v0.16.4
+https://github.com/n42-gateway/n42-gateway/releases/tag/v0.13.23
+https://github.com/n42-gateway/n42-gateway/releases/tag/v0.14.16
+https://github.com/n42-gateway/n42-gateway/releases/tag/v0.15.8
+https://github.com/n42-gateway/n42-gateway/releases/tag/v0.16.5
 https://github.com/nestjs/nest/releases/tag/v10.4.22
 https://github.com/nestjs/nest/releases/tag/v11.2.15
 https://github.com/nestjs/nest/releases/tag/v12.7.6
@@ -3784,7 +3785,7 @@ https://github.com/renovatebot/renovate/releases/tag/41.173.1
 https://github.com/renovatebot/renovate/releases/tag/42.99.0
 https://github.com/renovatebot/renovate/releases/tag/43.288.0
 https://github.com/renovatebot/renovate/releases/tag/44.264.1
-https://github.com/renovatebot/renovate/releases/tag/45.55.0
+https://github.com/renovatebot/renovate/releases/tag/45.56.2
 https://github.com/roundcube/roundcubemail/releases/tag/1.0.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.1.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.2.13
