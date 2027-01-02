@@ -2580,7 +2580,7 @@ https://github.com/fluent/fluent-bit/releases/tag/v4.1.2
 https://github.com/fluent/fluent-bit/releases/tag/v4.2.8
 https://github.com/fluent/fluent-bit/releases/tag/v5.0.11
 https://github.com/fluent/fluent-bit/releases/tag/v5.1.5
-https://github.com/fluent/fluent-bit/releases/tag/v5.2.2
+https://github.com/fluent/fluent-bit/releases/tag/v5.2.3
 https://github.com/fluxcd/flux/releases/tag/1.25.4
 https://github.com/fluxcd/flux2/releases/tag/v2.0.1
 https://github.com/fluxcd/flux2/releases/tag/v2.1.2
@@ -3362,7 +3362,7 @@ https://github.com/micronaut-projects/micronaut-core/releases/tag/v1.3.7
 https://github.com/micronaut-projects/micronaut-core/releases/tag/v2.5.13
 https://github.com/micronaut-projects/micronaut-core/releases/tag/v3.11.0
 https://github.com/micronaut-projects/micronaut-core/releases/tag/v4.10.38
-https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.3
+https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.4
 https://github.com/mondoohq/cnspec/releases/tag/v10.12.2
 https://github.com/mondoohq/cnspec/releases/tag/v11.69.1
 https://github.com/mondoohq/cnspec/releases/tag/v12.23.1
@@ -3377,6 +3377,7 @@ https://github.com/n42-gateway/n42-gateway/releases/tag/v0.13.23
 https://github.com/n42-gateway/n42-gateway/releases/tag/v0.14.16
 https://github.com/n42-gateway/n42-gateway/releases/tag/v0.15.8
 https://github.com/n42-gateway/n42-gateway/releases/tag/v0.16.5
+https://github.com/n42-gateway/n42-gateway/releases/tag/v0.17.1
 https://github.com/nestjs/nest/releases/tag/v10.4.22
 https://github.com/nestjs/nest/releases/tag/v11.2.16
 https://github.com/nestjs/nest/releases/tag/v12.8.0
@@ -3429,6 +3430,7 @@ https://github.com/numpy/numpy/releases/tag/v2.2.6
 https://github.com/numpy/numpy/releases/tag/v2.3.5
 https://github.com/numpy/numpy/releases/tag/v2.4.6
 https://github.com/numpy/numpy/releases/tag/v2.5.5
+https://github.com/numpy/numpy/releases/tag/v2.6.0
 https://github.com/nuxt/nuxt/releases/tag/v1.4.5
 https://github.com/nuxt/nuxt/releases/tag/v2.18.1
 https://github.com/nuxt/nuxt/releases/tag/v3.21.11
@@ -3785,7 +3787,7 @@ https://github.com/renovatebot/renovate/releases/tag/41.173.1
 https://github.com/renovatebot/renovate/releases/tag/42.99.0
 https://github.com/renovatebot/renovate/releases/tag/43.288.0
 https://github.com/renovatebot/renovate/releases/tag/44.264.1
-https://github.com/renovatebot/renovate/releases/tag/45.60.6
+https://github.com/renovatebot/renovate/releases/tag/45.61.0
 https://github.com/roundcube/roundcubemail/releases/tag/1.0.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.1.12
 https://github.com/roundcube/roundcubemail/releases/tag/1.2.13
@@ -3809,6 +3811,7 @@ https://github.com/ruby/ruby/releases/tag/v3_4_13
 https://github.com/ruby/ruby/releases/tag/v4.0.10
 https://github.com/ruby/ruby/releases/tag/v4.1.0
 https://github.com/rust-lang/rust/releases/tag/1.100.1
+https://github.com/rust-lang/rust/releases/tag/1.101.0
 https://github.com/rust-lang/rust/releases/tag/1.29.2
 https://github.com/rust-lang/rust/releases/tag/1.30.1
 https://github.com/rust-lang/rust/releases/tag/1.31.1
@@ -4112,7 +4115,7 @@ https://github.com/vuejs/core/releases/tag/v3.1.5
 https://github.com/vuejs/core/releases/tag/v3.2.47
 https://github.com/vuejs/core/releases/tag/v3.3.13
 https://github.com/vuejs/core/releases/tag/v3.4.38
-https://github.com/vuejs/core/releases/tag/v3.5.48
+https://github.com/vuejs/core/releases/tag/v3.5.49
 https://github.com/vuejs/vue/releases/tag/v1.0.28
 https://github.com/vuejs/vue/releases/tag/v2.0.8
 https://github.com/vuejs/vue/releases/tag/v2.1.10
